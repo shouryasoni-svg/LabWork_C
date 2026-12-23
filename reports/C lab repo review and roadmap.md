@@ -163,11 +163,11 @@ git commit -m "Stop tracking compiled files and add .gitignore"
 
 `--cached` keeps the files on your computer and only removes them from Git.
 
-### Remove empty files
+### Remove the empty file
 
 ```bash
-git rm loops/loop23.c python/Q1.py
-git commit -m "Remove empty files"
+git rm loops/loop23.c
+git commit -m "Remove empty loop23.c"
 ```
 
 If you will not start a project in `hackathon/project.c` soon, remove it in the same way.
