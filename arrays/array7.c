@@ -9,7 +9,11 @@ int main(){
     }
     printf("Enter the positionn to be deleted: ");
     scanf("%d", &pos);
-    for(i = pos; i < n-1; i++){
+    if(pos < 1 || pos > n){
+        printf("Invalid position\n");
+        return 1;
+    }
+    for(i = pos-1; i < n-1; i++){
         a[i] = a[i+1];
     }
     n--;
