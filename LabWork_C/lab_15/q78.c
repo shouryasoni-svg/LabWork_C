@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main(){
     int a[10][10], n, i, j, sum = 0;
 
     printf("Enter the order of the square matrix: ");
