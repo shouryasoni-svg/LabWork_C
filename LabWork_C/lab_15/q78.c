@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int main(void) {
-    int [10][a10], n, i, j, sum = 0;
+int main(){
+    int a[10][10], n, i, j, sum = 0;
 
     printf("Enter the order of the square matrix: ");
     scanf("%d", &n);
