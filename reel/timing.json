@@ -1,0 +1,84 @@
+{
+  "song": "Haseena - SHASHXNK (prod. yushxn)",
+  "status": "Line starts: published synced lyrics, averaged over both hooks. Tempo and the last three lines: measured from the official 15 s store preview. Word timing inside lines 1-8 is estimated. Re-check against the real audio.",
+  "clipStartInSong": 15.0,
+  "duration": 32.5333,
+  "fps": 30,
+  "bpm": 59,
+  "beatOffset": -0.375,
+  "beats": [],
+  "lines": [
+    {
+      "text": "Jana teri *aankhein, *aankhein",
+      "start": 0.5,
+      "end": 3.45,
+      "words": [[0.5, 0.93], [0.95, 1.38], [1.42, 2.35], [2.5, 3.45]]
+    },
+    {
+      "text": "Haan karti hain kuch *baatein",
+      "start": 4.32,
+      "end": 7.2,
+      "words": [[4.32, 4.85], [4.88, 5.38], [5.42, 5.74], [5.78, 6.14], [6.18, 7.2]]
+    },
+    {
+      "text": "Aa *padh loon inko main bhi, main bhi",
+      "start": 8.05,
+      "end": 11.0,
+      "words": [[8.05, 8.24], [8.26, 8.62], [8.64, 8.95], [8.98, 9.44], [9.47, 9.72], [9.75, 10.1], [10.3, 10.58], [10.61, 11.0]]
+    },
+    {
+      "text": "Le *doobengi yeh mujhko",
+      "start": 11.98,
+      "end": 13.85,
+      "words": [[11.98, 12.2], [12.22, 12.95], [12.98, 13.24], [13.27, 13.85]]
+    },
+    {
+      "text": "Aisi *mriga *nayni",
+      "start": 14.15,
+      "end": 16.0,
+      "words": [[14.15, 14.62], [14.65, 15.25], [15.28, 16.0]]
+    },
+    {
+      "text": "Le ja *dil mera",
+      "start": 16.66,
+      "end": 18.4,
+      "words": [[16.66, 16.94], [16.96, 17.28], [17.3, 17.72], [17.75, 18.4]]
+    },
+    {
+      "text": "Ya *doori rakh",
+      "start": 19.02,
+      "end": 20.2,
+      "words": [[19.02, 19.24], [19.26, 19.76], [19.79, 20.2]]
+    },
+    {
+      "text": "Ya de de tu *dawa",
+      "start": 20.61,
+      "end": 22.35,
+      "words": [[20.61, 20.84], [20.86, 21.09], [21.11, 21.34], [21.37, 21.64], [21.67, 22.35]]
+    },
+    {
+      "text": "Meri dukhti +nabz",
+      "start": 22.96,
+      "end": 24.2,
+      "words": [[22.96, 23.3], [23.32, 23.76], [23.79, 24.2]]
+    },
+    {
+      "text": "Na *aankhon se pila mujhe tu",
+      "start": 24.7,
+      "end": 27.95,
+      "words": [[24.7, 24.9], [24.92, 25.45], [25.47, 25.78], [25.82, 26.6], [26.77, 27.3], [27.57, 27.95]]
+    },
+    {
+      "text": "Saanson mein mere",
+      "start": 28.4,
+      "end": 29.84,
+      "words": [[28.4, 29.1], [29.14, 29.36], [29.38, 29.84]]
+    },
+    {
+      "text": "+Dhuaan aur tu hi tu",
+      "start": 29.86,
+      "end": 32.0,
+      "words": [[29.86, 30.6], [30.84, 31.05], [31.08, 31.34], [31.37, 31.66], [31.69, 32.0]]
+    }
+  ]
+}
